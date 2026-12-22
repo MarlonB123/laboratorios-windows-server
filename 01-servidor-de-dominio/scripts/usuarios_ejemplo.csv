@@ -1,0 +1,3 @@
+userPrincipalName;SamAccountName;Name;GivenName;SurName;Department;Title;Company;EmailAddress;Description;Country
+usuario1@benavides.com;usuario1;Usuario Uno;Usuario;Uno;IT;ESTUDIANTE;marlonb;usuario1@benavides.com;Usuario de prueba;EC
+usuario2@benavides.com;usuario2;Usuario Dos;Usuario;Dos;OPERACIONES;ESTUDIANTE;marlonb;usuario2@benavides.com;Usuario de prueba;EC
